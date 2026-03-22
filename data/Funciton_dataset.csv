@@ -1,0 +1,1001 @@
+num_parameters,parameter_types,return_type,operation_type,function_name
+1,"['str', 'str']",list,sorting,sort_list
+2,['str'],list,filter,filter_data
+2,"['str', 'str']",list,sorting,sort_list
+1,['list'],int,multiplication,multiply_numbers
+1,"['str', 'str']",float,division,divide_numbers
+2,['str'],int,addition,add_numbers
+2,"['float', 'float']",int,multiplication,multiply_numbers
+1,['list'],str,concatenation,concat_strings
+2,['int'],float,division,divide_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+2,"['int', 'int']",list,sorting,sort_list
+1,"['float', 'float']",list,filter,filter_data
+2,['int'],list,filter,filter_data
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+2,"['str', 'str']",bool,search,search_element
+1,['list'],int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+2,"['int', 'int']",int,addition,add_numbers
+1,['str'],list,sorting,sort_list
+2,['str'],int,subtraction,subtract_numbers
+2,['list'],int,addition,add_numbers
+1,['int'],int,addition,add_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+2,"['int', 'int']",int,addition,add_numbers
+2,"['float', 'float']",int,addition,add_numbers
+2,['str'],float,division,divide_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,['dict'],list,sorting,sort_list
+1,"['float', 'float']",int,subtraction,subtract_numbers
+2,['int'],int,addition,add_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,"['int', 'int']",list,sorting,sort_list
+2,['str'],list,filter,filter_data
+2,['dict'],int,multiplication,multiply_numbers
+2,"['str', 'str']",bool,search,search_element
+2,['str'],int,subtraction,subtract_numbers
+1,['int'],float,division,divide_numbers
+1,['str'],int,multiplication,multiply_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['dict'],int,addition,add_numbers
+2,['str'],int,subtraction,subtract_numbers
+2,"['int', 'int']",list,filter,filter_data
+2,['str'],int,addition,add_numbers
+1,['dict'],float,division,divide_numbers
+2,"['str', 'str']",bool,search,search_element
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,['list'],bool,search,search_element
+1,"['int', 'int']",int,subtraction,subtract_numbers
+2,['int'],list,sorting,sort_list
+1,"['int', 'int']",int,subtraction,subtract_numbers
+2,['int'],int,multiplication,multiply_numbers
+1,['str'],list,filter,filter_data
+1,['int'],bool,search,search_element
+1,"['str', 'str']",int,multiplication,multiply_numbers
+2,['int'],int,multiplication,multiply_numbers
+1,['str'],str,concatenation,concat_strings
+2,"['str', 'str']",list,sorting,sort_list
+1,"['int', 'int']",bool,search,search_element
+1,"['float', 'float']",str,concatenation,concat_strings
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['float', 'float']",bool,search,search_element
+2,"['float', 'float']",str,concatenation,concat_strings
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['dict'],int,multiplication,multiply_numbers
+2,['str'],list,sorting,sort_list
+2,['int'],int,multiplication,multiply_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+2,['dict'],bool,search,search_element
+2,['dict'],int,subtraction,subtract_numbers
+2,['dict'],bool,search,search_element
+2,"['str', 'str']",str,concatenation,concat_strings
+2,['str'],int,multiplication,multiply_numbers
+2,['int'],bool,search,search_element
+1,['dict'],str,concatenation,concat_strings
+1,['list'],list,sorting,sort_list
+1,['str'],int,addition,add_numbers
+1,['dict'],str,concatenation,concat_strings
+1,['str'],list,filter,filter_data
+1,['dict'],list,sorting,sort_list
+2,['dict'],list,filter,filter_data
+2,['list'],bool,search,search_element
+1,"['int', 'int']",str,concatenation,concat_strings
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['str'],str,concatenation,concat_strings
+1,['dict'],list,sorting,sort_list
+1,['int'],str,concatenation,concat_strings
+2,['str'],int,addition,add_numbers
+1,['str'],int,subtraction,subtract_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['str'],int,multiplication,multiply_numbers
+2,"['int', 'int']",bool,search,search_element
+2,['int'],list,sorting,sort_list
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['float', 'float']",int,addition,add_numbers
+2,['int'],str,concatenation,concat_strings
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['int'],bool,search,search_element
+2,['list'],bool,search,search_element
+2,"['int', 'int']",str,concatenation,concat_strings
+2,['int'],int,addition,add_numbers
+1,"['int', 'int']",list,filter,filter_data
+1,"['float', 'float']",str,concatenation,concat_strings
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,"['str', 'str']",list,sorting,sort_list
+1,['int'],int,subtraction,subtract_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+1,['str'],list,filter,filter_data
+1,['dict'],int,multiplication,multiply_numbers
+2,['int'],float,division,divide_numbers
+1,['str'],bool,search,search_element
+1,"['float', 'float']",float,division,divide_numbers
+1,"['float', 'float']",int,addition,add_numbers
+1,['int'],float,division,divide_numbers
+2,['str'],bool,search,search_element
+2,"['float', 'float']",str,concatenation,concat_strings
+2,['list'],int,subtraction,subtract_numbers
+2,"['int', 'int']",int,addition,add_numbers
+1,"['float', 'float']",int,addition,add_numbers
+2,['list'],int,multiplication,multiply_numbers
+1,['list'],float,division,divide_numbers
+2,"['float', 'float']",float,division,divide_numbers
+2,['int'],int,subtraction,subtract_numbers
+1,['list'],int,addition,add_numbers
+1,['list'],list,sorting,sort_list
+1,"['str', 'str']",int,addition,add_numbers
+2,"['str', 'str']",int,subtraction,subtract_numbers
+2,"['str', 'str']",str,concatenation,concat_strings
+1,"['str', 'str']",str,concatenation,concat_strings
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,['str'],str,concatenation,concat_strings
+1,"['float', 'float']",bool,search,search_element
+1,"['float', 'float']",list,sorting,sort_list
+2,['dict'],float,division,divide_numbers
+1,['str'],int,subtraction,subtract_numbers
+1,"['str', 'str']",list,filter,filter_data
+1,['int'],list,filter,filter_data
+2,"['float', 'float']",bool,search,search_element
+2,"['int', 'int']",list,filter,filter_data
+1,"['str', 'str']",bool,search,search_element
+2,['str'],int,addition,add_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+2,['int'],list,filter,filter_data
+1,['int'],float,division,divide_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+2,['str'],float,division,divide_numbers
+1,"['str', 'str']",bool,search,search_element
+2,"['float', 'float']",float,division,divide_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['str', 'str']",bool,search,search_element
+2,"['str', 'str']",float,division,divide_numbers
+2,"['float', 'float']",int,multiplication,multiply_numbers
+2,"['int', 'int']",bool,search,search_element
+1,['dict'],float,division,divide_numbers
+2,['list'],list,filter,filter_data
+2,['str'],list,sorting,sort_list
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['list'],int,subtraction,subtract_numbers
+1,['int'],list,sorting,sort_list
+2,['int'],str,concatenation,concat_strings
+1,['str'],int,subtraction,subtract_numbers
+1,['str'],int,multiplication,multiply_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+1,"['int', 'int']",list,filter,filter_data
+2,['list'],bool,search,search_element
+2,['str'],int,subtraction,subtract_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+2,['dict'],list,filter,filter_data
+2,"['str', 'str']",int,addition,add_numbers
+2,['dict'],list,filter,filter_data
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,['int'],bool,search,search_element
+2,"['str', 'str']",bool,search,search_element
+1,"['str', 'str']",str,concatenation,concat_strings
+1,"['float', 'float']",list,sorting,sort_list
+1,['dict'],bool,search,search_element
+2,['str'],float,division,divide_numbers
+2,['dict'],list,filter,filter_data
+1,"['int', 'int']",bool,search,search_element
+1,"['float', 'float']",int,addition,add_numbers
+1,['str'],list,filter,filter_data
+2,['dict'],bool,search,search_element
+1,"['str', 'str']",int,addition,add_numbers
+1,['int'],float,division,divide_numbers
+2,['list'],list,sorting,sort_list
+2,"['str', 'str']",list,filter,filter_data
+2,['list'],str,concatenation,concat_strings
+2,['dict'],list,sorting,sort_list
+2,['list'],str,concatenation,concat_strings
+1,['str'],list,filter,filter_data
+2,['dict'],bool,search,search_element
+1,['int'],float,division,divide_numbers
+1,"['int', 'int']",int,addition,add_numbers
+1,['int'],list,sorting,sort_list
+2,['int'],int,multiplication,multiply_numbers
+2,['str'],int,addition,add_numbers
+1,['int'],int,multiplication,multiply_numbers
+2,['list'],int,addition,add_numbers
+1,['dict'],list,sorting,sort_list
+1,"['str', 'str']",list,sorting,sort_list
+2,['dict'],int,subtraction,subtract_numbers
+1,['int'],list,filter,filter_data
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['list'],float,division,divide_numbers
+2,['dict'],int,addition,add_numbers
+1,['str'],list,filter,filter_data
+2,"['str', 'str']",str,concatenation,concat_strings
+1,"['int', 'int']",list,sorting,sort_list
+2,['int'],list,filter,filter_data
+1,['str'],float,division,divide_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+2,"['int', 'int']",list,filter,filter_data
+2,['str'],str,concatenation,concat_strings
+2,['int'],bool,search,search_element
+1,['int'],float,division,divide_numbers
+2,"['str', 'str']",int,subtraction,subtract_numbers
+1,"['int', 'int']",list,filter,filter_data
+2,"['float', 'float']",float,division,divide_numbers
+1,"['int', 'int']",float,division,divide_numbers
+2,['int'],int,subtraction,subtract_numbers
+1,"['str', 'str']",int,addition,add_numbers
+2,['int'],bool,search,search_element
+1,['list'],list,sorting,sort_list
+2,"['str', 'str']",bool,search,search_element
+1,"['int', 'int']",list,sorting,sort_list
+1,['list'],int,subtraction,subtract_numbers
+1,"['int', 'int']",list,sorting,sort_list
+2,['list'],int,subtraction,subtract_numbers
+2,"['float', 'float']",float,division,divide_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['str', 'str']",float,division,divide_numbers
+2,"['float', 'float']",bool,search,search_element
+2,['dict'],list,sorting,sort_list
+2,['dict'],int,addition,add_numbers
+2,['dict'],int,addition,add_numbers
+1,['list'],str,concatenation,concat_strings
+2,"['int', 'int']",float,division,divide_numbers
+2,['int'],bool,search,search_element
+1,"['int', 'int']",list,sorting,sort_list
+1,"['float', 'float']",int,addition,add_numbers
+1,['dict'],str,concatenation,concat_strings
+1,"['str', 'str']",list,sorting,sort_list
+1,"['int', 'int']",float,division,divide_numbers
+2,"['float', 'float']",bool,search,search_element
+2,"['int', 'int']",list,sorting,sort_list
+1,"['float', 'float']",int,multiplication,multiply_numbers
+2,['list'],int,addition,add_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+1,"['int', 'int']",float,division,divide_numbers
+1,"['float', 'float']",float,division,divide_numbers
+1,['int'],bool,search,search_element
+1,['int'],int,subtraction,subtract_numbers
+2,['str'],float,division,divide_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,"['str', 'str']",float,division,divide_numbers
+1,"['int', 'int']",float,division,divide_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+1,"['float', 'float']",bool,search,search_element
+2,['str'],list,filter,filter_data
+2,"['int', 'int']",float,division,divide_numbers
+2,['int'],int,addition,add_numbers
+1,['int'],str,concatenation,concat_strings
+2,"['str', 'str']",list,sorting,sort_list
+1,"['float', 'float']",bool,search,search_element
+1,"['float', 'float']",float,division,divide_numbers
+1,"['int', 'int']",bool,search,search_element
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['list'],bool,search,search_element
+1,"['str', 'str']",int,addition,add_numbers
+2,"['int', 'int']",str,concatenation,concat_strings
+2,['str'],int,addition,add_numbers
+2,['dict'],int,multiplication,multiply_numbers
+2,"['str', 'str']",list,sorting,sort_list
+1,['list'],str,concatenation,concat_strings
+2,['str'],str,concatenation,concat_strings
+2,['int'],float,division,divide_numbers
+2,['list'],list,sorting,sort_list
+2,"['str', 'str']",int,addition,add_numbers
+1,"['str', 'str']",list,filter,filter_data
+2,['dict'],int,addition,add_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['str'],list,sorting,sort_list
+2,['list'],int,addition,add_numbers
+2,"['str', 'str']",int,addition,add_numbers
+2,['dict'],list,filter,filter_data
+2,"['str', 'str']",bool,search,search_element
+1,"['float', 'float']",int,addition,add_numbers
+1,['int'],int,multiplication,multiply_numbers
+1,"['int', 'int']",int,addition,add_numbers
+2,['list'],list,filter,filter_data
+2,['str'],str,concatenation,concat_strings
+2,['dict'],list,filter,filter_data
+1,['dict'],int,addition,add_numbers
+1,['int'],bool,search,search_element
+2,['int'],int,multiplication,multiply_numbers
+1,"['str', 'str']",list,filter,filter_data
+1,"['str', 'str']",int,addition,add_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['int', 'int']",list,sorting,sort_list
+2,['str'],float,division,divide_numbers
+2,['str'],int,addition,add_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['str'],list,sorting,sort_list
+1,"['float', 'float']",list,sorting,sort_list
+1,"['float', 'float']",list,sorting,sort_list
+2,"['int', 'int']",int,addition,add_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,"['int', 'int']",list,sorting,sort_list
+2,['str'],list,sorting,sort_list
+1,"['float', 'float']",int,multiplication,multiply_numbers
+2,"['int', 'int']",int,addition,add_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['float', 'float']",list,filter,filter_data
+1,"['int', 'int']",float,division,divide_numbers
+2,['dict'],float,division,divide_numbers
+2,['int'],int,addition,add_numbers
+1,"['int', 'int']",float,division,divide_numbers
+1,['str'],float,division,divide_numbers
+1,['dict'],list,filter,filter_data
+2,['str'],int,multiplication,multiply_numbers
+2,"['float', 'float']",bool,search,search_element
+2,"['float', 'float']",list,sorting,sort_list
+1,['int'],int,subtraction,subtract_numbers
+1,"['int', 'int']",float,division,divide_numbers
+1,['dict'],float,division,divide_numbers
+2,['str'],float,division,divide_numbers
+1,"['str', 'str']",list,sorting,sort_list
+1,['dict'],list,filter,filter_data
+2,"['int', 'int']",list,filter,filter_data
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,"['float', 'float']",bool,search,search_element
+1,['int'],bool,search,search_element
+1,['str'],list,filter,filter_data
+1,['int'],int,multiplication,multiply_numbers
+2,['list'],float,division,divide_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['str', 'str']",list,filter,filter_data
+1,"['float', 'float']",list,sorting,sort_list
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['dict'],str,concatenation,concat_strings
+1,['str'],bool,search,search_element
+1,['list'],int,addition,add_numbers
+2,"['float', 'float']",float,division,divide_numbers
+1,"['float', 'float']",list,sorting,sort_list
+1,"['str', 'str']",bool,search,search_element
+1,"['float', 'float']",int,addition,add_numbers
+1,"['str', 'str']",bool,search,search_element
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,['dict'],list,sorting,sort_list
+1,['dict'],bool,search,search_element
+2,"['float', 'float']",float,division,divide_numbers
+1,['int'],int,multiplication,multiply_numbers
+2,['dict'],str,concatenation,concat_strings
+2,['list'],float,division,divide_numbers
+1,"['float', 'float']",int,addition,add_numbers
+1,"['int', 'int']",list,filter,filter_data
+1,['int'],list,filter,filter_data
+1,['int'],list,sorting,sort_list
+2,"['float', 'float']",list,sorting,sort_list
+2,['str'],int,addition,add_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+1,['list'],bool,search,search_element
+1,['list'],str,concatenation,concat_strings
+1,"['float', 'float']",str,concatenation,concat_strings
+1,['list'],str,concatenation,concat_strings
+1,['str'],int,subtraction,subtract_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,"['str', 'str']",list,filter,filter_data
+1,"['str', 'str']",bool,search,search_element
+2,['dict'],list,filter,filter_data
+2,['str'],list,sorting,sort_list
+1,"['str', 'str']",list,sorting,sort_list
+2,"['int', 'int']",int,addition,add_numbers
+2,['dict'],bool,search,search_element
+1,['str'],str,concatenation,concat_strings
+1,['list'],bool,search,search_element
+1,"['str', 'str']",float,division,divide_numbers
+2,"['str', 'str']",int,addition,add_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+2,"['str', 'str']",list,sorting,sort_list
+2,"['str', 'str']",list,sorting,sort_list
+2,['str'],int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,"['int', 'int']",list,filter,filter_data
+1,"['float', 'float']",float,division,divide_numbers
+2,"['int', 'int']",bool,search,search_element
+1,"['str', 'str']",list,sorting,sort_list
+1,['str'],bool,search,search_element
+2,['dict'],bool,search,search_element
+2,"['int', 'int']",float,division,divide_numbers
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+2,['dict'],list,filter,filter_data
+1,['int'],int,addition,add_numbers
+2,['int'],list,filter,filter_data
+2,['dict'],bool,search,search_element
+1,['list'],int,subtraction,subtract_numbers
+2,['int'],str,concatenation,concat_strings
+2,"['float', 'float']",int,addition,add_numbers
+1,"['int', 'int']",list,filter,filter_data
+2,['list'],list,filter,filter_data
+2,"['int', 'int']",bool,search,search_element
+1,['int'],int,multiplication,multiply_numbers
+2,"['str', 'str']",bool,search,search_element
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['dict'],float,division,divide_numbers
+2,['str'],int,multiplication,multiply_numbers
+1,['list'],list,sorting,sort_list
+1,['list'],float,division,divide_numbers
+2,"['int', 'int']",str,concatenation,concat_strings
+1,['list'],bool,search,search_element
+2,['dict'],int,addition,add_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,['int'],int,multiplication,multiply_numbers
+2,['dict'],int,subtraction,subtract_numbers
+2,['str'],str,concatenation,concat_strings
+2,"['int', 'int']",int,addition,add_numbers
+2,['list'],float,division,divide_numbers
+1,['str'],list,filter,filter_data
+1,['dict'],float,division,divide_numbers
+1,['int'],str,concatenation,concat_strings
+1,"['float', 'float']",int,addition,add_numbers
+2,['list'],float,division,divide_numbers
+2,['dict'],float,division,divide_numbers
+2,['dict'],int,subtraction,subtract_numbers
+2,['list'],list,sorting,sort_list
+2,"['int', 'int']",int,subtraction,subtract_numbers
+2,['int'],int,subtraction,subtract_numbers
+1,['list'],int,addition,add_numbers
+1,"['str', 'str']",bool,search,search_element
+1,"['int', 'int']",str,concatenation,concat_strings
+2,['int'],int,addition,add_numbers
+2,['list'],int,multiplication,multiply_numbers
+2,"['int', 'int']",list,sorting,sort_list
+2,"['float', 'float']",list,filter,filter_data
+1,['int'],int,multiplication,multiply_numbers
+1,['str'],list,filter,filter_data
+1,['int'],int,multiplication,multiply_numbers
+2,['int'],int,multiplication,multiply_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,['dict'],int,subtraction,subtract_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+1,"['int', 'int']",list,sorting,sort_list
+1,['int'],bool,search,search_element
+2,"['str', 'str']",float,division,divide_numbers
+1,['str'],int,subtraction,subtract_numbers
+1,"['str', 'str']",list,filter,filter_data
+1,"['int', 'int']",bool,search,search_element
+2,"['str', 'str']",str,concatenation,concat_strings
+1,"['int', 'int']",float,division,divide_numbers
+1,"['int', 'int']",list,sorting,sort_list
+1,"['int', 'int']",int,subtraction,subtract_numbers
+2,['list'],int,multiplication,multiply_numbers
+2,['list'],bool,search,search_element
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,['str'],int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+2,['list'],int,addition,add_numbers
+2,"['int', 'int']",bool,search,search_element
+1,"['int', 'int']",int,addition,add_numbers
+2,['dict'],int,subtraction,subtract_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+2,['dict'],float,division,divide_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,"['str', 'str']",bool,search,search_element
+1,"['str', 'str']",int,addition,add_numbers
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['str', 'str']",list,sorting,sort_list
+2,['int'],int,subtraction,subtract_numbers
+2,"['str', 'str']",bool,search,search_element
+1,['int'],float,division,divide_numbers
+2,"['int', 'int']",list,sorting,sort_list
+2,"['int', 'int']",bool,search,search_element
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+2,['dict'],list,sorting,sort_list
+1,['str'],list,filter,filter_data
+2,['int'],bool,search,search_element
+1,['list'],int,addition,add_numbers
+2,['str'],list,filter,filter_data
+2,"['str', 'str']",int,subtraction,subtract_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,"['int', 'int']",list,filter,filter_data
+2,"['str', 'str']",str,concatenation,concat_strings
+2,"['str', 'str']",list,filter,filter_data
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['int', 'int']",int,addition,add_numbers
+2,['str'],list,filter,filter_data
+2,['int'],bool,search,search_element
+1,"['float', 'float']",bool,search,search_element
+1,"['str', 'str']",float,division,divide_numbers
+1,['str'],bool,search,search_element
+1,"['str', 'str']",str,concatenation,concat_strings
+2,['int'],int,addition,add_numbers
+1,['str'],bool,search,search_element
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,['str'],int,addition,add_numbers
+1,['int'],int,addition,add_numbers
+2,['str'],int,addition,add_numbers
+2,['list'],bool,search,search_element
+2,['str'],bool,search,search_element
+2,['str'],str,concatenation,concat_strings
+1,['str'],str,concatenation,concat_strings
+1,['int'],str,concatenation,concat_strings
+1,"['str', 'str']",float,division,divide_numbers
+2,['list'],bool,search,search_element
+2,"['int', 'int']",bool,search,search_element
+2,"['str', 'str']",bool,search,search_element
+2,"['float', 'float']",list,filter,filter_data
+1,"['str', 'str']",int,addition,add_numbers
+2,"['str', 'str']",str,concatenation,concat_strings
+1,"['int', 'int']",float,division,divide_numbers
+2,['str'],str,concatenation,concat_strings
+2,['int'],float,division,divide_numbers
+1,"['int', 'int']",list,sorting,sort_list
+2,"['str', 'str']",list,sorting,sort_list
+1,['int'],float,division,divide_numbers
+1,['list'],list,sorting,sort_list
+2,['dict'],str,concatenation,concat_strings
+2,['str'],bool,search,search_element
+2,['dict'],float,division,divide_numbers
+1,['str'],bool,search,search_element
+2,"['float', 'float']",int,addition,add_numbers
+2,['list'],int,multiplication,multiply_numbers
+1,"['int', 'int']",int,addition,add_numbers
+2,['dict'],int,addition,add_numbers
+2,"['str', 'str']",list,filter,filter_data
+2,['list'],int,subtraction,subtract_numbers
+2,['list'],list,sorting,sort_list
+2,"['float', 'float']",bool,search,search_element
+2,['list'],str,concatenation,concat_strings
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,['dict'],int,subtraction,subtract_numbers
+1,['int'],list,filter,filter_data
+2,['dict'],list,filter,filter_data
+1,['list'],int,multiplication,multiply_numbers
+1,"['str', 'str']",bool,search,search_element
+1,['str'],bool,search,search_element
+1,['list'],int,multiplication,multiply_numbers
+2,"['str', 'str']",bool,search,search_element
+2,"['str', 'str']",int,subtraction,subtract_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+2,"['str', 'str']",int,subtraction,subtract_numbers
+2,['int'],list,sorting,sort_list
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+1,['dict'],list,sorting,sort_list
+2,['int'],bool,search,search_element
+1,"['float', 'float']",int,subtraction,subtract_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+2,"['float', 'float']",bool,search,search_element
+1,"['float', 'float']",bool,search,search_element
+2,['int'],int,subtraction,subtract_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,['int'],float,division,divide_numbers
+2,['list'],str,concatenation,concat_strings
+2,"['int', 'int']",int,addition,add_numbers
+1,['str'],bool,search,search_element
+1,"['int', 'int']",bool,search,search_element
+2,['dict'],list,sorting,sort_list
+1,['list'],str,concatenation,concat_strings
+1,['int'],list,sorting,sort_list
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['float', 'float']",bool,search,search_element
+1,"['int', 'int']",int,multiplication,multiply_numbers
+2,['str'],bool,search,search_element
+1,['list'],int,subtraction,subtract_numbers
+1,['dict'],bool,search,search_element
+2,"['float', 'float']",float,division,divide_numbers
+1,"['str', 'str']",int,addition,add_numbers
+2,['dict'],str,concatenation,concat_strings
+1,"['int', 'int']",int,multiplication,multiply_numbers
+2,['dict'],float,division,divide_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,"['str', 'str']",list,filter,filter_data
+2,['dict'],str,concatenation,concat_strings
+2,"['int', 'int']",str,concatenation,concat_strings
+1,['int'],int,addition,add_numbers
+1,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['float', 'float']",int,subtraction,subtract_numbers
+2,['list'],int,addition,add_numbers
+1,"['float', 'float']",bool,search,search_element
+1,"['str', 'str']",list,sorting,sort_list
+1,['dict'],int,addition,add_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,"['int', 'int']",list,filter,filter_data
+1,['dict'],float,division,divide_numbers
+2,['str'],list,sorting,sort_list
+2,"['int', 'int']",bool,search,search_element
+2,['list'],bool,search,search_element
+1,['str'],str,concatenation,concat_strings
+1,['str'],int,addition,add_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['int'],int,multiplication,multiply_numbers
+1,['list'],list,filter,filter_data
+2,['str'],list,filter,filter_data
+2,['int'],str,concatenation,concat_strings
+2,"['int', 'int']",float,division,divide_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+1,['int'],int,addition,add_numbers
+2,['list'],str,concatenation,concat_strings
+2,['int'],list,sorting,sort_list
+1,"['str', 'str']",bool,search,search_element
+2,"['int', 'int']",list,sorting,sort_list
+1,['str'],list,sorting,sort_list
+2,['int'],int,multiplication,multiply_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+1,['int'],int,subtraction,subtract_numbers
+2,"['float', 'float']",int,addition,add_numbers
+1,['list'],float,division,divide_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+1,"['str', 'str']",str,concatenation,concat_strings
+1,['str'],list,sorting,sort_list
+2,['list'],int,addition,add_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['list'],list,sorting,sort_list
+2,['dict'],list,sorting,sort_list
+2,['int'],int,multiplication,multiply_numbers
+2,['dict'],bool,search,search_element
+2,['int'],bool,search,search_element
+1,['list'],int,multiplication,multiply_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,['list'],int,multiplication,multiply_numbers
+2,['dict'],int,addition,add_numbers
+1,"['int', 'int']",list,sorting,sort_list
+1,['list'],str,concatenation,concat_strings
+1,"['int', 'int']",bool,search,search_element
+2,['dict'],float,division,divide_numbers
+2,['int'],str,concatenation,concat_strings
+1,['list'],float,division,divide_numbers
+2,['list'],bool,search,search_element
+1,['int'],int,subtraction,subtract_numbers
+2,"['int', 'int']",bool,search,search_element
+2,['int'],int,subtraction,subtract_numbers
+2,['str'],int,addition,add_numbers
+1,['dict'],list,filter,filter_data
+2,"['int', 'int']",int,addition,add_numbers
+1,['int'],int,multiplication,multiply_numbers
+1,"['float', 'float']",bool,search,search_element
+1,"['int', 'int']",float,division,divide_numbers
+2,['dict'],int,subtraction,subtract_numbers
+2,"['int', 'int']",list,filter,filter_data
+1,"['int', 'int']",list,filter,filter_data
+2,['list'],list,filter,filter_data
+2,['list'],float,division,divide_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+2,['int'],list,filter,filter_data
+1,['int'],int,addition,add_numbers
+1,"['str', 'str']",float,division,divide_numbers
+2,['str'],list,filter,filter_data
+1,"['str', 'str']",bool,search,search_element
+1,['dict'],list,filter,filter_data
+2,"['int', 'int']",int,addition,add_numbers
+2,"['str', 'str']",int,addition,add_numbers
+1,['int'],float,division,divide_numbers
+2,"['str', 'str']",bool,search,search_element
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['list'],list,sorting,sort_list
+1,['int'],list,filter,filter_data
+1,['str'],int,subtraction,subtract_numbers
+1,"['str', 'str']",float,division,divide_numbers
+2,"['str', 'str']",list,filter,filter_data
+2,['str'],bool,search,search_element
+1,"['int', 'int']",list,sorting,sort_list
+1,['int'],bool,search,search_element
+2,"['str', 'str']",bool,search,search_element
+2,['dict'],list,sorting,sort_list
+1,"['float', 'float']",bool,search,search_element
+1,"['int', 'int']",int,addition,add_numbers
+1,['dict'],str,concatenation,concat_strings
+2,"['str', 'str']",str,concatenation,concat_strings
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['float', 'float']",list,sorting,sort_list
+1,"['str', 'str']",int,multiplication,multiply_numbers
+2,['list'],int,addition,add_numbers
+2,['int'],str,concatenation,concat_strings
+1,['int'],bool,search,search_element
+2,['str'],list,sorting,sort_list
+2,"['float', 'float']",list,sorting,sort_list
+2,['dict'],float,division,divide_numbers
+2,['dict'],list,filter,filter_data
+2,"['str', 'str']",list,filter,filter_data
+1,['list'],int,subtraction,subtract_numbers
+2,"['float', 'float']",list,sorting,sort_list
+1,['str'],int,subtraction,subtract_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,['dict'],list,sorting,sort_list
+1,['list'],int,addition,add_numbers
+2,"['str', 'str']",bool,search,search_element
+2,['list'],int,multiplication,multiply_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+1,['list'],int,subtraction,subtract_numbers
+2,"['float', 'float']",bool,search,search_element
+1,['str'],int,multiplication,multiply_numbers
+1,['str'],float,division,divide_numbers
+2,"['int', 'int']",str,concatenation,concat_strings
+1,['dict'],list,sorting,sort_list
+2,['dict'],str,concatenation,concat_strings
+1,"['float', 'float']",int,addition,add_numbers
+1,"['float', 'float']",list,sorting,sort_list
+1,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['str'],int,subtraction,subtract_numbers
+1,['int'],int,addition,add_numbers
+2,['int'],list,sorting,sort_list
+2,['dict'],str,concatenation,concat_strings
+2,['list'],int,multiplication,multiply_numbers
+1,"['str', 'str']",str,concatenation,concat_strings
+2,"['str', 'str']",int,subtraction,subtract_numbers
+2,"['int', 'int']",int,subtraction,subtract_numbers
+1,['dict'],int,multiplication,multiply_numbers
+2,"['float', 'float']",int,addition,add_numbers
+2,['dict'],int,addition,add_numbers
+2,['dict'],list,filter,filter_data
+1,['list'],int,addition,add_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+2,['int'],list,sorting,sort_list
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,"['float', 'float']",list,sorting,sort_list
+1,"['str', 'str']",list,filter,filter_data
+1,"['float', 'float']",int,addition,add_numbers
+2,"['int', 'int']",int,multiplication,multiply_numbers
+2,"['int', 'int']",int,addition,add_numbers
+2,"['int', 'int']",list,filter,filter_data
+1,['str'],list,sorting,sort_list
+1,['str'],list,sorting,sort_list
+1,"['int', 'int']",list,sorting,sort_list
+2,['str'],list,filter,filter_data
+2,"['str', 'str']",list,filter,filter_data
+2,['dict'],list,filter,filter_data
+1,"['float', 'float']",bool,search,search_element
+1,['int'],list,filter,filter_data
+1,['str'],int,subtraction,subtract_numbers
+2,['int'],bool,search,search_element
+2,['str'],int,multiplication,multiply_numbers
+1,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+1,"['int', 'int']",list,filter,filter_data
+1,['dict'],int,multiplication,multiply_numbers
+2,['str'],list,filter,filter_data
+1,['dict'],int,subtraction,subtract_numbers
+1,"['int', 'int']",str,concatenation,concat_strings
+2,"['float', 'float']",list,filter,filter_data
+2,['dict'],int,subtraction,subtract_numbers
+2,"['float', 'float']",int,multiplication,multiply_numbers
+2,['int'],int,multiplication,multiply_numbers
+2,['str'],str,concatenation,concat_strings
+1,['str'],int,subtraction,subtract_numbers
+2,['list'],bool,search,search_element
+2,['dict'],list,sorting,sort_list
+2,"['str', 'str']",str,concatenation,concat_strings
+1,['str'],int,multiplication,multiply_numbers
+2,['dict'],list,filter,filter_data
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['str'],int,addition,add_numbers
+2,['str'],str,concatenation,concat_strings
+1,['int'],int,multiplication,multiply_numbers
+2,['dict'],int,multiplication,multiply_numbers
+1,['list'],int,subtraction,subtract_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+1,['str'],list,filter,filter_data
+1,['dict'],float,division,divide_numbers
+1,"['int', 'int']",int,subtraction,subtract_numbers
+1,['list'],int,subtraction,subtract_numbers
+2,['int'],int,addition,add_numbers
+2,['list'],list,sorting,sort_list
+1,['str'],bool,search,search_element
+2,['int'],list,filter,filter_data
+2,['int'],float,division,divide_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,['str'],list,sorting,sort_list
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,"['str', 'str']",list,filter,filter_data
+1,"['int', 'int']",list,filter,filter_data
+1,"['float', 'float']",bool,search,search_element
+1,['str'],int,subtraction,subtract_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+1,['int'],int,multiplication,multiply_numbers
+2,['int'],bool,search,search_element
+2,['list'],bool,search,search_element
+1,['dict'],float,division,divide_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,['list'],str,concatenation,concat_strings
+2,['str'],str,concatenation,concat_strings
+1,['str'],int,addition,add_numbers
+2,"['float', 'float']",list,sorting,sort_list
+2,"['int', 'int']",str,concatenation,concat_strings
+1,['str'],str,concatenation,concat_strings
+2,"['float', 'float']",list,sorting,sort_list
+1,"['int', 'int']",list,sorting,sort_list
+1,"['str', 'str']",int,addition,add_numbers
+1,['str'],int,multiplication,multiply_numbers
+2,"['float', 'float']",int,addition,add_numbers
+2,['str'],list,filter,filter_data
+2,['str'],float,division,divide_numbers
+1,['list'],int,multiplication,multiply_numbers
+1,['int'],int,multiplication,multiply_numbers
+2,['str'],int,multiplication,multiply_numbers
+1,['str'],list,filter,filter_data
+1,"['int', 'int']",int,addition,add_numbers
+1,['dict'],str,concatenation,concat_strings
+2,"['float', 'float']",list,filter,filter_data
+1,['str'],float,division,divide_numbers
+2,"['float', 'float']",str,concatenation,concat_strings
+1,['list'],float,division,divide_numbers
+2,['list'],bool,search,search_element
+1,['int'],bool,search,search_element
+2,"['float', 'float']",float,division,divide_numbers
+1,['str'],list,sorting,sort_list
+2,['dict'],int,addition,add_numbers
+1,['int'],bool,search,search_element
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,['dict'],int,subtraction,subtract_numbers
+2,['dict'],float,division,divide_numbers
+2,['list'],int,multiplication,multiply_numbers
+2,['list'],int,addition,add_numbers
+1,"['str', 'str']",int,addition,add_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+2,['int'],str,concatenation,concat_strings
+2,"['int', 'int']",int,subtraction,subtract_numbers
+1,"['str', 'str']",int,subtraction,subtract_numbers
+1,['dict'],float,division,divide_numbers
+1,"['float', 'float']",float,division,divide_numbers
+2,"['int', 'int']",float,division,divide_numbers
+2,"['str', 'str']",int,addition,add_numbers
+1,['list'],float,division,divide_numbers
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['list'],float,division,divide_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,['list'],int,multiplication,multiply_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,['int'],bool,search,search_element
+1,['dict'],int,addition,add_numbers
+1,['int'],bool,search,search_element
+2,"['float', 'float']",list,filter,filter_data
+1,['dict'],int,multiplication,multiply_numbers
+1,"['int', 'int']",list,filter,filter_data
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['dict'],bool,search,search_element
+1,['str'],str,concatenation,concat_strings
+1,"['int', 'int']",list,filter,filter_data
+2,['list'],int,subtraction,subtract_numbers
+2,['str'],float,division,divide_numbers
+2,"['float', 'float']",int,multiplication,multiply_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+1,['dict'],int,subtraction,subtract_numbers
+1,['dict'],int,subtraction,subtract_numbers
+2,['list'],list,filter,filter_data
+1,"['str', 'str']",int,addition,add_numbers
+2,['dict'],int,subtraction,subtract_numbers
+1,"['str', 'str']",list,filter,filter_data
+2,"['str', 'str']",int,addition,add_numbers
+2,['str'],list,filter,filter_data
+1,"['int', 'int']",bool,search,search_element
+2,['int'],int,multiplication,multiply_numbers
+1,"['str', 'str']",int,addition,add_numbers
+1,['str'],int,addition,add_numbers
+1,"['float', 'float']",int,addition,add_numbers
+2,['dict'],float,division,divide_numbers
+1,"['int', 'int']",bool,search,search_element
+1,['str'],bool,search,search_element
+2,"['str', 'str']",list,filter,filter_data
+2,['str'],int,multiplication,multiply_numbers
+2,"['float', 'float']",float,division,divide_numbers
+2,"['int', 'int']",str,concatenation,concat_strings
+2,['int'],int,addition,add_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+1,"['float', 'float']",float,division,divide_numbers
+2,['dict'],int,subtraction,subtract_numbers
+2,"['str', 'str']",float,division,divide_numbers
+1,['list'],float,division,divide_numbers
+2,"['str', 'str']",int,subtraction,subtract_numbers
+1,['int'],int,addition,add_numbers
+2,['int'],list,filter,filter_data
+1,"['float', 'float']",int,addition,add_numbers
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['str'],int,subtraction,subtract_numbers
+2,['str'],int,multiplication,multiply_numbers
+1,"['str', 'str']",list,sorting,sort_list
+1,['dict'],int,multiplication,multiply_numbers
+1,['dict'],list,sorting,sort_list
+1,"['float', 'float']",list,sorting,sort_list
+1,['dict'],list,sorting,sort_list
+2,"['float', 'float']",str,concatenation,concat_strings
+1,['list'],int,multiplication,multiply_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,"['float', 'float']",bool,search,search_element
+2,['list'],str,concatenation,concat_strings
+1,['str'],int,subtraction,subtract_numbers
+2,['int'],bool,search,search_element
+1,"['str', 'str']",list,sorting,sort_list
+1,"['int', 'int']",bool,search,search_element
+1,['int'],list,filter,filter_data
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,['dict'],list,filter,filter_data
+2,['dict'],str,concatenation,concat_strings
+2,['int'],int,addition,add_numbers
+2,['int'],int,addition,add_numbers
+1,"['float', 'float']",int,multiplication,multiply_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,"['int', 'int']",int,addition,add_numbers
+1,['dict'],list,filter,filter_data
+2,['str'],bool,search,search_element
+1,"['float', 'float']",float,division,divide_numbers
+1,"['str', 'str']",list,sorting,sort_list
+2,"['float', 'float']",int,addition,add_numbers
+1,['list'],int,addition,add_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,"['int', 'int']",list,filter,filter_data
+1,"['str', 'str']",int,multiplication,multiply_numbers
+1,['dict'],bool,search,search_element
+1,['dict'],str,concatenation,concat_strings
+2,"['str', 'str']",list,filter,filter_data
+2,['dict'],int,addition,add_numbers
+1,['str'],int,multiplication,multiply_numbers
+1,['int'],str,concatenation,concat_strings
+2,['int'],int,subtraction,subtract_numbers
+2,['str'],int,addition,add_numbers
+1,['list'],list,sorting,sort_list
+1,['list'],int,subtraction,subtract_numbers
+1,"['float', 'float']",int,addition,add_numbers
+2,['str'],str,concatenation,concat_strings
+1,"['int', 'int']",int,multiplication,multiply_numbers
+1,['str'],int,multiplication,multiply_numbers
+2,['int'],str,concatenation,concat_strings
+1,['dict'],int,multiplication,multiply_numbers
+2,['dict'],int,subtraction,subtract_numbers
+1,['int'],list,sorting,sort_list
+2,"['str', 'str']",int,multiplication,multiply_numbers
+1,['dict'],list,filter,filter_data
+1,"['int', 'int']",str,concatenation,concat_strings
+1,"['str', 'str']",str,concatenation,concat_strings
+1,"['str', 'str']",list,filter,filter_data
+1,['int'],int,subtraction,subtract_numbers
+2,"['float', 'float']",int,subtraction,subtract_numbers
+1,['dict'],str,concatenation,concat_strings
+2,['str'],int,multiplication,multiply_numbers
+2,"['float', 'float']",list,sorting,sort_list
+1,"['int', 'int']",str,concatenation,concat_strings
+2,['str'],int,subtraction,subtract_numbers
+2,['str'],float,division,divide_numbers
+2,"['str', 'str']",list,filter,filter_data
+1,"['float', 'float']",str,concatenation,concat_strings
+1,['int'],float,division,divide_numbers
+1,['int'],float,division,divide_numbers
+1,['dict'],list,sorting,sort_list
+1,['str'],int,subtraction,subtract_numbers
+2,['str'],bool,search,search_element
+1,['list'],str,concatenation,concat_strings
+1,['dict'],int,subtraction,subtract_numbers
+2,['dict'],float,division,divide_numbers
+2,['int'],list,filter,filter_data
+2,['list'],list,filter,filter_data
+1,['str'],float,division,divide_numbers
+2,"['str', 'str']",list,sorting,sort_list
+1,['dict'],int,multiplication,multiply_numbers
+2,['list'],list,sorting,sort_list
+1,['list'],list,filter,filter_data
+2,['int'],bool,search,search_element
+1,['int'],list,sorting,sort_list
+2,['int'],str,concatenation,concat_strings
+2,['str'],str,concatenation,concat_strings
+2,"['int', 'int']",list,sorting,sort_list
+1,['list'],int,subtraction,subtract_numbers
+2,['list'],int,subtraction,subtract_numbers
+1,['list'],int,multiplication,multiply_numbers
+1,['list'],bool,search,search_element
+1,['str'],int,multiplication,multiply_numbers
+2,"['int', 'int']",list,sorting,sort_list
+1,"['float', 'float']",str,concatenation,concat_strings
+2,"['int', 'int']",int,multiplication,multiply_numbers
+1,"['float', 'float']",str,concatenation,concat_strings
+2,['int'],bool,search,search_element
+1,['list'],list,filter,filter_data
+2,"['float', 'float']",int,addition,add_numbers
+2,"['str', 'str']",int,multiplication,multiply_numbers
+2,['int'],int,multiplication,multiply_numbers
+2,['str'],int,multiplication,multiply_numbers
+1,"['str', 'str']",bool,search,search_element
+2,"['int', 'int']",int,multiplication,multiply_numbers
+2,['list'],list,sorting,sort_list
+1,['str'],float,division,divide_numbers
+2,['str'],list,filter,filter_data
